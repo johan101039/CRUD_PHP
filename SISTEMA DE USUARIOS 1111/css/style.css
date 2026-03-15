@@ -1,0 +1,194 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 40px;
+}
+
+/* CONTENEDOR */
+
+.container {
+    width: 1000px;
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* TITULO */
+
+.title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* CONTENIDO */
+
+.content {
+    display: flex;
+    gap: 30px;
+}
+
+/* FORMULARIO */
+
+.form-box {
+    width: 35%;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.form-box label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-box input:focus {
+    outline: none;
+    border: 1px solid #4facfe;
+}
+
+/* BOTON */
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #4facfe;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2b8cff;
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* TABLA */
+
+.table-box {
+    width: 65%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #4facfe;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f2f2f2;
+}
+
+/* ICONOS */
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* espacio entre botones */
+}
+
+.actions a {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-right: 10px;
+    /* espacio entre botones */
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.edit {
+    background: #28a745;
+}
+
+.delete {
+    background: #dc3545;
+}
+
+.edit:hover {
+    background: #1e7e34;
+}
+
+.delete:hover {
+    background: #b02a37;
+}
+
+/* MENSAJES ERROR */
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.mensaje {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mensaje-ok {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mensaje-del {
+    background: #dc3545;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 10px;
+}
